@@ -115,6 +115,7 @@ LeetCode Solutions..
 | [1587-bank-account-summary-ii](https://github.com/reshamgupta13/leetcode_solution/tree/main/1587-bank-account-summary-ii/) | Easy |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/reshamgupta13/leetcode_solution/tree/main/1633-percentage-of-users-attended-a-contest/) | Easy |
 | [1661-average-time-of-process-per-machine](https://github.com/reshamgupta13/leetcode_solution/tree/main/1661-average-time-of-process-per-machine/) | Easy |
+| [1667-fix-names-in-a-table](https://github.com/reshamgupta13/leetcode_solution/tree/main/1667-fix-names-in-a-table/) | Easy |
 | [1683-invalid-tweets](https://github.com/reshamgupta13/leetcode_solution/tree/main/1683-invalid-tweets/) | Easy |
 | [1729-find-followers-count](https://github.com/reshamgupta13/leetcode_solution/tree/main/1729-find-followers-count/) | Easy |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/reshamgupta13/leetcode_solution/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
